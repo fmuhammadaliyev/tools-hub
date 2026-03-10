@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Developer Tools Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Developer Tools Hub</h1>
+      <button onclick="toggleMode()">🌙</button>
+    </header>
+
+    <div class="container">
+      <div class="tool">
+        <h2>Password Generator</h2>
+        <input id="password" />
+        <button onclick="generatePassword()">Generate</button>
+        <button onclick="copyText('password')">Copy</button>
+      </div>
+
+      <div class="tool">
+        <h2>Gradient Generator</h2>
+        <input type="color" id="color1" />
+        <input type="color" id="color2" />
+        <button onclick="generateGradient()">Generate</button>
+        <div id="gradientBox"></div>
+        <p id="gradientCode"></p>
+      </div>
+
+      <div class="tool">
+        <h2>UUID Generator</h2>
+        <input id="uuid" />
+        <button onclick="generateUUID()">Generate</button>
+        <button onclick="copyText('uuid')">Copy</button>
+      </div>
+
+      <div class="tool">
+        <h2>Base64 Encode / Decode</h2>
+        <textarea id="baseInput"></textarea>
+        <button onclick="encode()">Encode</button>
+        <button onclick="decode()">Decode</button>
+        <textarea id="baseOutput"></textarea>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
